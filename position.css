@@ -1,0 +1,107 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+img{
+    
+    width: 300px;
+    position: relative;
+    top: 150px;
+    left: 600px;
+}
+.absolute1{
+    position: absolute;
+   top: 200px; 
+left: 500px;
+}
+.absolute2{
+     position: absolute;
+    top:250px;
+    left: 450px;
+}
+.absolute3{
+     position: absolute;
+    top: 300px;
+    left: 450px;
+}
+.absolute4{
+     position: absolute;
+    top: 350px;
+    left: 450px;
+}
+.absolute5{
+     position: absolute;
+    top: 400px;
+    left: 460px;
+}
+.absolute6{
+     position: absolute;
+    top: 400px;
+    right: 460px;
+}
+.absolute7{
+     position: absolute;
+    top: 200px;
+    right: 500px; ;
+}
+.absolute8{
+     position: absolute;
+    top: 250px;
+    right: 450px;
+}
+.absolute9{
+position: absolute;
+    top: 300px;
+    right: 450px;
+}
+.absolute10{
+     position: absolute;
+    top: 350px;
+    right: 470px;
+}
+
+
+.absolute1:hover {
+    cursor:pointer
+
+    
+}
+.absolute2:hover{
+     cursor:pointer
+
+}
+.absolute3:hover{
+     cursor:pointer
+     
+}
+.absolute4:hover{
+     cursor:pointer
+     
+}
+.absolute5:hover{
+     cursor:pointer
+     
+}
+.absolute6:hover{
+     cursor:pointer
+
+}
+.absolute7:hover{
+     cursor:pointer
+
+}
+.absolute8:hover{
+      cursor:pointer
+
+
+}
+.absolute9:hover{
+ cursor:pointer
+ 
+}
+.absolute10:hover{
+     cursor:pointer
+}
+
+
